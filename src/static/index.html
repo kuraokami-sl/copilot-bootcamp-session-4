@@ -20,6 +20,65 @@
     <main>
       <section id="capabilities-container">
         <h3>Available Capabilities</h3>
+        <div id="filter-toolbar" aria-label="Capability filters">
+          <div class="filter-row">
+            <div class="form-group filter-group filter-search">
+              <label for="search-input">Search</label>
+              <input
+                type="text"
+                id="search-input"
+                placeholder="Search capabilities, descriptions, consultants, certifications"
+              />
+            </div>
+            <div class="form-group filter-group">
+              <label for="practice-filter">Practice Area</label>
+              <select id="practice-filter">
+                <option value="">All practice areas</option>
+              </select>
+            </div>
+            <div class="form-group filter-group">
+              <label for="industry-filter">Industry</label>
+              <select id="industry-filter">
+                <option value="">All industries</option>
+              </select>
+            </div>
+            <div class="form-group filter-group">
+              <label for="skill-filter">Skill Level</label>
+              <select id="skill-filter">
+                <option value="">All skill levels</option>
+              </select>
+            </div>
+          </div>
+          <div class="filter-row">
+            <div class="form-group filter-group">
+              <label for="availability-filter">Availability</label>
+              <select id="availability-filter">
+                <option value="">All capabilities</option>
+                <option value="available">Capacity greater than 0</option>
+              </select>
+            </div>
+            <div class="form-group filter-group">
+              <label for="certification-filter">Certification Keyword</label>
+              <input
+                type="text"
+                id="certification-filter"
+                placeholder="e.g. scrum, aws, security"
+              />
+            </div>
+            <div class="form-group filter-group">
+              <label for="sort-select">Sort By</label>
+              <select id="sort-select">
+                <option value="name">Capability name (A-Z)</option>
+                <option value="capacity">Available capacity (high to low)</option>
+                <option value="consultants">Registered consultants (high to low)</option>
+                <option value="practice">Practice area (A-Z), then name</option>
+              </select>
+            </div>
+            <div class="filter-actions">
+              <button type="button" id="clear-filters-btn">Clear Filters</button>
+            </div>
+          </div>
+        </div>
         <div id="capabilities-list">
           <!-- Capabilities will be loaded here -->
           <p>Loading capabilities...</p>

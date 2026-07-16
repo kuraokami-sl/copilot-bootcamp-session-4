@@ -81,6 +81,70 @@ section h3 {
   font-size: 1.4rem;
 }
 
+#filter-toolbar {
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid #dbe9f7;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #ffffff, #f3f8ff);
+}
+
+.filter-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.filter-row:last-child {
+  margin-bottom: 0;
+}
+
+.filter-group {
+  flex: 1 1 170px;
+  margin-bottom: 0;
+}
+
+.filter-search {
+  flex: 2 1 280px;
+}
+
+.filter-group label {
+  font-size: 0.9rem;
+}
+
+.filter-actions {
+  display: flex;
+  align-items: end;
+  flex: 0 0 auto;
+}
+
+#clear-filters-btn {
+  background: #ffffff;
+  color: #003d7a;
+  border: 1px solid #7aa7d5;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#clear-filters-btn:hover {
+  background: #eaf2fb;
+  border-color: #0066cc;
+}
+
+.empty-state {
+  padding: 20px;
+  text-align: center;
+  color: #5f6f82;
+  background: #f7fbff;
+  border: 1px dashed #a7c6e5;
+  border-radius: 8px;
+}
+
 .capability-card {
   margin-bottom: 20px;
   padding: 20px;
@@ -303,5 +367,22 @@ footer {
   
   .header-text h2 {
     font-size: 1rem;
+  }
+
+  .filter-row {
+    flex-direction: column;
+  }
+
+  .filter-group,
+  .filter-search {
+    flex: 1 1 auto;
+  }
+
+  .filter-actions {
+    align-items: stretch;
+  }
+
+  #clear-filters-btn {
+    width: 100%;
   }
 }
